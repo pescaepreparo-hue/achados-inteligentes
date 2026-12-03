@@ -1,3 +1,17 @@
+# Achados Inteligentes — V2 dezembro 2026 (proposta de atualização)
+
+A versão nesta branch preserva o catálogo original e a publicação atual da branch main. Inclui home sazonal 12.12, Natal e Réveillon/verão, atalhos de marketplaces, categorias compactas, favoritos locais, filtros e ordenação, seções de descontos, cupons, ranking e links compartilháveis de detalhes via ?produto=ID. Amazon e AliExpress aparecem como integrações futuras.
+
+## Dados reais e lançamento comercial
+
+O catálogo existente não contém preços, cupons ou contagem de vendas verificados. Por isso as respectivas seções exibem estados vazios, sem inventar desconto, ranking ou cupom. A contagem regressiva informa a data do calendário (12/12/2026, horário de Brasília), não a vigência de cada oferta. Favoritos são guardados no navegador, sem conta.
+
+Para uma oferta real, além dos campos existentes, registrar `verification: "verified"`, `price` (número em BRL), `checkedAt` (ISO com fuso), `previousPrice` e `referenceVerified: true` somente se o preço de referência for documentado e corresponder à mesma oferta/variante. O preço verificado expira na interface após 48h. Guardar a origem/evidência da verificação para auditoria. A referência deve atender às regras aplicáveis; não marcar como verificada sem conferir. O ranking exige `sales`, `salesVerified: true` e `salesCheckedAt` no produto, com metodologia documentada. Cupons podem ser cadastrados em `window.ACHADOS_CUPONS` com `store`, `code`, `terms`, `expiresAt` e `verified: true`.
+
+Nenhuma API foi integrada nesta atualização; preços não são coletados automaticamente, os links de afiliado existentes ainda precisam ser validados e as páginas de detalhes são rotas de consulta do catálogo, não páginas SEO individuais indexáveis. A atualização não inclui backend, cadastro administrativo autenticado ou histórico persistente. Antes de publicar: validar visualmente em desktop/mobile, testar cliques e favoritos, verificar as URLs de destino/comissões, confirmar regras de mídia, cadastrar ofertas reais e revisar políticas de privacidade/contato. Sem credenciais em arquivos públicos.
+
+---
+
 # Achados Inteligentes — Vitrine inicial de 10 produtos (20/11/2026)
 
 ## Hospedagem
